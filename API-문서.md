@@ -8,10 +8,12 @@
 
 # 게시판
 > 자유게시판/인증게시판/BEST게시판
+- 기본 형식 : /board/{categoriId}
+- categoriId : 자유 `1`, 인증 `2`, BEST `3`
 
 ## 자유게시판
 - **전체 조회**
-  - `GET board/1`
+  - `GET /board/1`
   - Request
     * Header `사용자 정보`
   * Response
