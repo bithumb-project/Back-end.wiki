@@ -62,7 +62,7 @@
 
 
 
-# 게시판
+# 커뮤니티
 
 > 자유게시판/인증게시판/BEST게시판
 >
@@ -102,7 +102,7 @@
 | lastModifiedDate | 수정일       | String "yyyy-MM-dd hh:mm:ss" |
 
 
-
+### 게시판
 - **전체 게시글 조회**
 
   - `GET /community/`
@@ -353,6 +353,25 @@
     - 성공 OK 200
     - 실패(작성자가 아님/권한 없음) 401
 
+- **게시글 추천**
+
+  - `POST /community/post/{postId}/recommend`
+
+  - Request
+
+    - Header `사용자 정보`
+
+  - Response
+
+    ```
+    {
+        "postId": "게시글ID",
+        "recommend": 추천수
+    }
+    ```
+
+### 댓글
+
 - **댓글 작성**
 
   - `POST /comments/{postId}`
@@ -431,24 +450,7 @@
   - Response
     - 성공 OK 200
     - 실패(작성자가 아님/권한 없음) 401
-- **게시글 추천**
-
-  - `POST /community/post/{postId}/recommend`
-
-  - Request
-
-    - Header `사용자 정보`
-
-  - Response
-
-    ```
-    {
-        "postId": "게시글ID",
-        "recommend": 추천수
-    }
-    ```
-
-    
+   
 
 
 
