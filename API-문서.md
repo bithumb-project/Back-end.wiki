@@ -56,7 +56,7 @@
   - `200`(Ok)
   - ```
     {
-      "Sign-In Successful!"
+      "jwt": "adsfasdfasdf" # 임의의 문자열
     }
     ```
 
