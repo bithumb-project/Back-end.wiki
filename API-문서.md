@@ -325,14 +325,14 @@
               "id": "commentID",
               "postId": "게시글ID"
               "userId": "댓글작성자ID",
-              "nickname": "작성자",
+              "nickname": "댓글작성자별명",
               "contents": "내용"
             },
             {
             	"id": "commentID",
               "postId": "게시글ID"
               "userId": "댓글작성자ID",
-              "nickname": "작성자",
+              "nickname": "댓글작성자별명",
               "contents": "내용"
             }
           ],
@@ -365,8 +365,6 @@
 
       ```
       {
-          "postId": "게시글ID",
-          "title": "제목",
           "contents": "내용"
       }
       ```
@@ -392,8 +390,18 @@
 - **댓글 수정**
 
   - `PUT /comments/{postId}`
+
   - Request
+
     * Header `사용자 정보`
+
+    * Body
+
+      ```
+      {
+      	"contents": "내용"
+      }
+      ```
 
   * Response
 
@@ -423,6 +431,7 @@
   - Response
     - 성공 OK 200
     - 실패(작성자가 아님/권한 없음) 401
+
 
 
 
