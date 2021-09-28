@@ -355,7 +355,7 @@
 
 - **게시글 추천**
 
-  - `POST /community/post/{postId}/recommend`
+  - `POST /recommend/{postId}`
 
   - Request
 
@@ -363,12 +363,7 @@
 
   - Response
 
-    ```
-    {
-        "postId": "게시글ID",
-        "recommend": 추천수
-    }
-    ```
+    - 성공 OK 200
 
 ### 댓글
 
