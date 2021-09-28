@@ -8,6 +8,59 @@
 사용자 토큰값
 ```
 
+### 사용자
+| 속성             | 의미       | 타입                         |
+| ---------------- | ---------- | ---------------------------- |
+| id               | 게시글ID   | Long                         |
+| email            | 이메일     | String                       |
+| nickname         | 별명       | String                       |
+| profile          | 사진       | String                       |
+| createdDate      | 등록일     | String "yyyy-MM-dd hh:mm:ss" |
+| lastModifiedDate | 수정일     | String "yyyy-MM-dd hh:mm:ss" |
+
+### 회원 가입
+- `post`, `/api/v1/member`
+- Request
+  - `email`, `password`, `nickname` 
+  - ```
+    {
+      "email": "test@test.com",
+      "password": "test1232!",
+      "nickname": "tester"
+    }
+    ```
+  - 아래의 case에서는 요청이 전달되지 않습니다.
+    - `email`이 비어있거나 이메일 형식이 아닌 경우
+    - 'password`가 비어있거나 8~15자리의 영문/숫자/특수문자의 조합이 아닌 경우
+    - 'nickname`이 비어있는 경우
+
+- Response
+  - `200`(Ok)
+  - ```
+    {
+      "Sign-Up Successful!"
+    }
+    ```
+
+### 로그인
+-`post`, `/api/v1/login`
+- Request
+  - `email`, `password`
+  - ```
+    {
+      "email": "test@test.com",
+      "password": "test1232!",
+    }
+    ```
+- Response
+  - `200`(Ok)
+  - ```
+    {
+      "Sign-In Successful!"
+    }
+    ```
+
+
 
 # 게시판
 
