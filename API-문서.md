@@ -431,6 +431,25 @@
   - Response
     - 성공 OK 200
     - 실패(작성자가 아님/권한 없음) 401
+- **게시글 추천**
+
+  - `POST /community/post/{postId}/recommend`
+
+  - Request
+
+    - Header `사용자 정보`
+
+  - Response
+
+    ```
+    {
+        "postId": "게시글ID",
+        "recommend": 추천수
+    }
+    ```
+
+    
+
 
 
 
