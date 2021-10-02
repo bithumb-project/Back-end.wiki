@@ -66,8 +66,8 @@
 
 > 자유게시판/인증게시판/BEST게시판
 >
-> - 기본 형식 : /community/{categoriId}
-> - categoriId : 자유 `0`, 인증 `1`, BEST `2`
+> - 기본 형식 : /community/{categoryId}
+> - categoryId : 자유 `0`, 인증 `1`, BEST `2`
 > - 페이징 되어 한 페이지에 게시글 20개씩 보임
 
 ### 타입
@@ -150,7 +150,7 @@
 
 - **카테고리별 게시글 조회**
 
-  - `GET /community/{categoriId}`
+  - `GET /community/{categoryId}`
   - Request
     * Header `사용자 정보`
 
