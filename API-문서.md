@@ -67,7 +67,7 @@
 > 자유게시판/인증게시판/BEST게시판
 >
 > - 기본 형식 : /community/{categoryId}
-> - categoryId : 자유 `0`, 인증 `1`, BEST `2`
+> - categoryId : 자유 `0`, 인증 `1`
 > - 페이징 되어 한 페이지에 게시글 20개씩 보임
 
 ### 타입
@@ -184,7 +184,46 @@
       	]
       }
       ```
+- **인기글 조회**
 
+  - `GET /community/best`
+  - Request
+    * Header `사용자 정보`
+
+  * Response
+
+    - 성공 OK 200
+
+    - Page<PostResponseDto>
+
+      ```
+      {
+      	"posts": [
+      		{
+      			"id": "postID",
+                  "userId": "작성자ID",
+                  "nickname": "작성자별명",
+                  "categoryId": "카테고리ID",
+                  "title": "제목",
+      			"viewCount": "조회수",
+      			"recommend": "추천수",
+      			"createdDate": "등록일",
+      			"lastModifiedDate": "수정일"
+      		},
+      		{
+      			"id": "postID",
+                  "userId": "작성자ID",
+                  "nickname": "작성자별명",
+                  "categoryId": "카테고리ID",
+                  "title": "제목",
+      			"viewCount": "조회수",
+      			"recommend": "추천수",
+      			"createdDate": "등록일",
+      			"lastModifiedDate": "수정일"
+      		}
+      	]
+      }
+      ```
 - **게시글 상세 조회**
 
   - `GET /community/post/{postId}`
