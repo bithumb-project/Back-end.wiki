@@ -395,7 +395,7 @@
 
 - **댓글 수정**
 
-  - `PUT /comments/{postId}`
+  - `PUT /comments/{commentsId}`
 
   - Request
 
@@ -431,7 +431,7 @@
 
 - **댓글 삭제**
 
-  - `DELETE /comments/{postId}`
+  - `DELETE /comments/{commentsId}`
   - Request
     * Header `사용자 정보`
   - Response
