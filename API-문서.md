@@ -76,10 +76,10 @@
 
 | 속성             | 의미       | 타입                         |
 | ---------------- | ---------- | ---------------------------- |
-| id               | 게시글ID   | Long                         |
-| userId           | 작성자ID   | Long                         |
+| id               | 게시글ID   | String                       |
+| userId           | 작성자ID   | String                       |
 | nickname         | 작성자별명 | String                       |
-| categoryId       | 카테고리ID | Long                         |
+| categoryId       | 카테고리ID | int                          |
 | title            | 제목       | String                       |
 | contents         | 내용       | String                       |
 | image            | 사진       | String                       |
@@ -93,9 +93,9 @@
 
 | 속성             | 의미         | 타입                         |
 | ---------------- | ------------ | ---------------------------- |
-| id               | 댓글ID       | Long                         |
-| postId           | 게시글ID     | Long                         |
-| userId           | 댓글작성자ID | Long                         |
+| id               | 댓글ID       | String                       |
+| postId           | 게시글ID     | String                       |
+| userId           | 댓글작성자ID | String                       |
 | nickname         | 작성자별명   | String                       |
 | contents         | 내용         | String                       |
 | createdDate      | 등록일       | String "yyyy-MM-dd hh:mm:ss" |
